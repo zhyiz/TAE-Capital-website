@@ -1,15 +1,14 @@
-import Image from "next/image";
-
 export default function Footer() {
   return (
     <footer className="border-t border-white/10 py-12 px-6">
       <div className="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
-        <Image
-          src="/logo.png"
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src="/logo.svg"
           alt="TAE Capital"
-          width={100}
-          height={50}
-          className="invert opacity-40"
+          width={120}
+          height={36}
+          className="opacity-40"
         />
         <div className="flex items-center gap-8 text-xs text-white/30">
           <a href="mailto:contact@taecapital.com" className="hover:text-white/60 transition-colors">

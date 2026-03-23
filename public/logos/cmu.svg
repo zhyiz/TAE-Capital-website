@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="white">
+  <!-- CMU Shield/Tartan simplified -->
+  <path d="M100 5L15 45v70c0 45 36 75 85 80 49-5 85-35 85-80V45L100 5z"/>
+  <path d="M100 15L25 50v65c0 40 32 67 75 72 43-5 75-32 75-72V50L100 15z" fill="black"/>
+  <!-- CMU letters inside shield -->
+  <text x="100" y="125" textAnchor="middle" fontFamily="Inter, system-ui, sans-serif" fontSize="52" fontWeight="800" fill="white" letterSpacing="4">CMU</text>
+</svg>

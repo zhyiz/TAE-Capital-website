@@ -15,13 +15,14 @@ export default function Hero() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 1, ease: "easeOut" }}
       >
-        <Image
-          src="/logo.png"
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src="/logo.svg"
           alt="TAE Capital"
-          width={280}
-          height={140}
-          priority
-          className="invert"
+          width={320}
+          height={96}
+          className="text-white"
+          style={{ color: "white" }}
         />
 
         <motion.p
